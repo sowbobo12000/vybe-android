@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">vybe</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_search">Search</string>
+    <string name="nav_sell">Sell</string>
+    <string name="nav_chat">Chat</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Auth -->
+    <string name="login_title">Welcome to vybe</string>
+    <string name="login_subtitle">Buy and sell with people nearby</string>
+    <string name="phone_placeholder">Enter your phone number</string>
+    <string name="continue_with_phone">Continue with Phone</string>
+    <string name="continue_with_google">Continue with Google</string>
+    <string name="continue_with_apple">Continue with Apple</string>
+    <string name="or_divider">or</string>
+    <string name="otp_title">Enter verification code</string>
+    <string name="otp_subtitle">We sent a 6-digit code to %1$s</string>
+    <string name="resend_code">Resend code</string>
+    <string name="verify">Verify</string>
+
+    <!-- Home -->
+    <string name="home_title">Discover</string>
+    <string name="hero_title">Find your vybe</string>
+    <string name="hero_subtitle">Curated items from your community</string>
+    <string name="nearby_listings">Nearby</string>
+    <string name="trending_listings">Trending</string>
+    <string name="recent_listings">Recent</string>
+
+    <!-- Listing -->
+    <string name="listing_detail">Listing Details</string>
+    <string name="make_offer">Make Offer</string>
+    <string name="buy_now">Buy Now</string>
+    <string name="share">Share</string>
+    <string name="save">Save</string>
+    <string name="description">Description</string>
+    <string name="seller_info">Seller Info</string>
+    <string name="manner_temperature">Manner Temp</string>
+    <string name="create_listing">Create Listing</string>
+    <string name="listing_title_hint">What are you selling?</string>
+    <string name="listing_price_hint">Price</string>
+    <string name="listing_description_hint">Describe your item</string>
+    <string name="add_photos">Add Photos</string>
+    <string name="post_listing">Post Listing</string>
+
+    <!-- Search -->
+    <string name="search_placeholder">Search vybe marketplace</string>
+    <string name="recent_searches">Recent Searches</string>
+    <string name="no_results">No results found</string>
+
+    <!-- Chat -->
+    <string name="conversations">Messages</string>
+    <string name="type_message">Type a message</string>
+    <string name="no_conversations">No conversations yet</string>
+
+    <!-- Profile -->
+    <string name="edit_profile">Edit Profile</string>
+    <string name="selling">Selling</string>
+    <string name="sold">Sold</string>
+    <string name="reviews">Reviews</string>
+    <string name="liked">Liked</string>
+    <string name="offers">Offers</string>
+    <string name="settings">Settings</string>
+    <string name="sign_out">Sign Out</string>
+
+    <!-- Communities -->
+    <string name="communities">Communities</string>
+    <string name="join_community">Join</string>
+    <string name="members_count">%1$d members</string>
+
+    <!-- Offers -->
+    <string name="your_offers">Your Offers</string>
+    <string name="offer_sent">Offer Sent</string>
+    <string name="offer_received">Offer Received</string>
+    <string name="accept">Accept</string>
+    <string name="decline">Decline</string>
+    <string name="counter">Counter</string>
+
+    <!-- Common -->
+    <string name="loading">Loading...</string>
+    <string name="error_generic">Something went wrong</string>
+    <string name="retry">Retry</string>
+    <string name="cancel">Cancel</string>
+    <string name="confirm">Confirm</string>
+    <string name="free">Free</string>
+</resources>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark Theme -->
+    <color name="vybe_background">#FF0A0A12</color>
+    <color name="vybe_background_alt">#FF0E0F18</color>
+    <color name="vybe_foreground">#FFE8E6F0</color>
+    <color name="vybe_surface">#FF13141F</color>
+    <color name="vybe_surface_hover">#FF1B1C2A</color>
+    <color name="vybe_border">#FF1F2036</color>
+    <color name="vybe_muted">#FF8086B0</color>
+    <color name="vybe_accent">#FFB78AF7</color>
+    <color name="vybe_accent_pink">#FFF0ABFC</color>
+    <color name="vybe_accent_cyan">#FF67E8F9</color>
+    <color name="vybe_accent_coral">#FFFDA4AF</color>
+
+    <!-- Light Theme -->
+    <color name="vybe_light_background">#FFFAF8F5</color>
+    <color name="vybe_light_foreground">#FF1A1A2E</color>
+    <color name="vybe_light_surface">#FFFFFFFF</color>
+    <color name="vybe_light_accent">#FF9B6FE0</color>
+
+    <!-- Gradient Colors -->
+    <color name="vybe_gradient_start">#FFC084FC</color>
+    <color name="vybe_gradient_mid">#FFA78BFA</color>
+    <color name="vybe_gradient_end">#FF818CF8</color>
+
+    <!-- Text Gradient -->
+    <color name="vybe_text_gradient_1">#FFFDA4AF</color>
+    <color name="vybe_text_gradient_2">#FFF0ABFC</color>
+    <color name="vybe_text_gradient_3">#FFB78AF7</color>
+    <color name="vybe_text_gradient_4">#FF67E8F9</color>
+</resources>
